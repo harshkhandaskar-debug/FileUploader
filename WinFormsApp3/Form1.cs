@@ -29,7 +29,7 @@ namespace FileUploaderApp
             txtUserId = new TextBox();
             txtUserId.Location = new Point(20, 20);
             txtUserId.Size = new Size(260, 25);
-            txtUserId.Text = "Enter User ID: ";
+            txtUserId.PlaceholderText = "Enter User ID: ";
             this.Controls.Add(txtUserId);
 
             btnUploadFile = new Button();
